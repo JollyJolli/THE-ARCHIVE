@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="THE ARCHIVE — a personal software museum preserving the code, systems, and traces of where Formen started programming.">
+    <meta name="theme-color" content="#0b0b0a">
+    <title>THE ARCHIVE — Where I Started Coding</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/museum.css">
+    <link rel="stylesheet" href="css/artifacts.css">
+    <link rel="stylesheet" href="css/overlays.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/reduced-motion.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#app">SKIP TO ARCHIVE</a>
+
+    <header class="site-header">
+      <a class="brand-mark" href="#/" aria-label="THE ARCHIVE — home">
+        <span>THE</span>
+        <span>ARCHIVE.</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Archive navigation">
+        <a class="nav-link" href="#/">INDEX</a>
+        <a class="nav-link" href="#/museum">MUSEUM</a>
+        <a class="nav-link" href="#/collections">COLLECTIONS</a>
+        <a class="nav-link" href="#/timeline">TIMELINE</a>
+        <a class="nav-link" href="#/search">SEARCH</a>
+      </nav>
+
+      <button class="museum-control button-raw" id="random-artifact" type="button">
+        OPEN RANDOM FILE
+      </button>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <p class="sr-only" role="status">Opening the archive.</p>
+    </main>
+
+    <div
+      class="artifact-overlay"
+      id="artifact-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Archive item viewer"
+    ></div>
+
+    <footer class="site-footer">
+      <p class="signature">WEBSITE BY FORMEN, BOTS BY FORMEN 2021</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

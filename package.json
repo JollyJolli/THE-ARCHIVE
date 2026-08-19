@@ -1,0 +1,16 @@
+{
+  "name": "the-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A static personal software museum built from preserved, redacted source evidence.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "preview": "node scripts/dev-server.mjs --dist",
+    "test": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

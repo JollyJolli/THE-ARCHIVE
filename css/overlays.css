@@ -1,0 +1,130 @@
+.artifact-overlay {
+  position: fixed;
+  z-index: var(--z-overlay);
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: clamp(0.75rem, 3vw, 3rem);
+  overflow: auto;
+  background: rgba(11, 11, 10, 0.96);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    opacity var(--transition-base),
+    visibility 0s linear var(--transition-base);
+}
+
+.artifact-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.artifact-viewer {
+  display: grid;
+  width: min(100%, 92rem);
+  max-height: calc(100svh - clamp(1.5rem, 6vw, 6rem));
+  grid-template-rows: auto minmax(0, 1fr);
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 0.8rem 0.8rem 0 var(--archive-red-dark);
+  color: var(--ink);
+  opacity: 0;
+  translate: 0 1.5rem;
+  transition:
+    opacity var(--transition-base),
+    translate var(--transition-base);
+}
+
+.artifact-overlay.is-open .artifact-viewer {
+  opacity: 1;
+  translate: 0 0;
+}
+
+.artifact-viewer__header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 2px solid var(--ink);
+}
+
+.artifact-viewer__header > * {
+  min-width: 0;
+}
+
+.artifact-viewer__body {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1.75fr) minmax(17rem, 0.75fr);
+  overflow: hidden;
+}
+
+.artifact-viewer__code {
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: clamp(1rem, 2.4vw, 2.6rem);
+  overflow: auto;
+  background: var(--ink);
+  color: var(--paper-deep);
+  white-space: pre;
+  -webkit-overflow-scrolling: touch;
+}
+
+.artifact-viewer__details {
+  min-width: 0;
+  padding: clamp(1rem, 2.4vw, 2.6rem);
+  overflow: auto;
+  border-left: 1px solid var(--ink);
+}
+
+.artifact-viewer__details > :last-child {
+  margin-bottom: 0;
+}
+
+.overlay-close,
+.copy-button,
+.viewer-nav {
+  appearance: none;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.overlay-close,
+.copy-button {
+  padding: 0.7rem 0.8rem;
+}
+
+.overlay-close:hover,
+.copy-button:hover,
+.viewer-nav:hover {
+  border-color: var(--archive-red);
+  background: var(--archive-red);
+  color: var(--paper-bright);
+}
+
+.viewer-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: var(--space-2);
+}
+
+.artifact-viewer .redaction-note {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}

@@ -1,0 +1,33 @@
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .route-enter,
+  .artifact-card,
+  .artifact-card:hover,
+  .artifact-card:focus-within,
+  .artifact-viewer,
+  .artifact-overlay.is-open .artifact-viewer,
+  .hero-title-line,
+  .collection-row__arrow,
+  .collection-row .arrow,
+  .evolution-arrow,
+  .skip-link {
+    rotate: 0deg !important;
+    scale: 1 !important;
+    transform: none !important;
+    translate: 0 0 !important;
+  }
+}

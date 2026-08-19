@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+
+  --ink: #0b0b0a;
+  --ink-soft: #151513;
+  --charcoal: #22221f;
+  --graphite: #383733;
+  --technical-grey: #8a877f;
+  --technical-grey-light: #b8b4aa;
+  --paper: #eeeae0;
+  --paper-deep: #d9d3c5;
+  --paper-bright: #faf7ee;
+  --archive-red: #c72a20;
+  --archive-red-dark: #871b15;
+  --line-dark: rgba(11, 11, 10, 0.28);
+  --line-light: rgba(238, 234, 224, 0.24);
+  --line-faint: rgba(238, 234, 224, 0.11);
+
+  --font-display: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --font-editorial: Georgia, "Times New Roman", Times, serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --text-2xs: 0.625rem;
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: clamp(1rem, 0.35vw + 0.92rem, 1.2rem);
+  --text-lg: clamp(1.35rem, 1.15vw + 1rem, 2.15rem);
+  --text-xl: clamp(2.2rem, 3.5vw + 1rem, 5.25rem);
+  --text-section: clamp(3.2rem, 7.2vw, 8.75rem);
+  --text-hero: clamp(5rem, 14.8vw, 14.5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+  --space-10: 10rem;
+  --space-11: 15rem;
+
+  --gutter: clamp(1rem, 3vw, 3.75rem);
+  --content-max: 112rem;
+  --reading-max: 43rem;
+  --header-height: 5.4rem;
+  --hairline: 1px;
+  --edge: 1px;
+  --hard-shadow: 0.48rem 0.48rem 0 rgba(0, 0, 0, 0.24);
+  --hard-shadow-red: 0.42rem 0.42rem 0 var(--archive-red-dark);
+  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --transition-fast: 140ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --z-header: 40;
+  --z-overlay: 100;
+}

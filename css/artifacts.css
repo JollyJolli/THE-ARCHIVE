@@ -1,0 +1,309 @@
+.contact-sheet,
+.artifact-grid {
+  display: grid;
+  grid-auto-flow: dense;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3.2vw, 4rem) clamp(1rem, 2.4vw, 3rem);
+  align-items: start;
+  padding: var(--space-5) clamp(0rem, 1.5vw, 1.8rem) var(--space-8);
+}
+
+.artifact-card {
+  --card-tilt: -0.35deg;
+  position: relative;
+  display: grid;
+  min-width: 0;
+  grid-column: span 4;
+  gap: var(--space-4);
+  padding: clamp(0.8rem, 1.5vw, 1.5rem);
+  border: 1px solid var(--ink);
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(11, 11, 10, 0.018) 0,
+    rgba(11, 11, 10, 0.018) 1px,
+    transparent 1px,
+    transparent 6px
+  );
+  box-shadow: var(--hard-shadow);
+  color: var(--ink);
+  rotate: var(--card-tilt);
+  transform-origin: 50% 70%;
+  transition:
+    translate var(--transition-base),
+    rotate var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.artifact-card::before {
+  position: absolute;
+  top: -0.38rem;
+  left: 1.2rem;
+  width: 2.6rem;
+  height: 0.7rem;
+  border-right: 1px solid rgba(11, 11, 10, 0.22);
+  border-left: 1px solid rgba(11, 11, 10, 0.22);
+  background: var(--paper-deep);
+  content: "";
+  opacity: 0.8;
+}
+
+.artifact-card::after {
+  position: absolute;
+  right: 0.55rem;
+  bottom: 0.55rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  background: var(--archive-red);
+  content: "";
+}
+
+.artifact-card:nth-child(3n + 2) {
+  --card-tilt: 0.42deg;
+}
+
+.artifact-card:nth-child(4n + 3) {
+  --card-tilt: -0.62deg;
+}
+
+.artifact-card:nth-child(5n) {
+  --card-tilt: 0.7deg;
+}
+
+.artifact-card:hover,
+.artifact-card:focus-within {
+  z-index: 2;
+  box-shadow: 0.65rem 0.65rem 0 var(--archive-red-dark);
+  rotate: 0deg;
+  translate: 0 -0.45rem;
+}
+
+.artifact-card--wide {
+  grid-column: span 6;
+}
+
+.artifact-card--small,
+.artifact-card--compact {
+  grid-column: span 3;
+}
+
+.artifact-card--medium {
+  grid-column: span 4;
+}
+
+.artifact-card--large {
+  grid-column: span 7;
+  padding: clamp(1rem, 2vw, 2rem);
+}
+
+.artifact-card--tall {
+  min-height: clamp(28rem, 54vw, 50rem);
+  grid-column: span 4;
+  align-content: space-between;
+}
+
+.artifact-card--offset {
+  margin-top: clamp(2rem, 8vw, 9rem);
+}
+
+.artifact-card--quote {
+  min-height: clamp(20rem, 32vw, 36rem);
+  grid-column: span 5;
+  align-content: space-between;
+  background-color: var(--archive-red);
+  color: var(--paper-bright);
+}
+
+.artifact-card--quote::after {
+  background: var(--ink);
+}
+
+.artifact-card--dark {
+  border-color: var(--technical-grey);
+  background-color: var(--ink-soft);
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(238, 234, 224, 0.025) 0,
+    rgba(238, 234, 224, 0.025) 1px,
+    transparent 1px,
+    transparent 5px
+  );
+  color: var(--paper);
+}
+
+.artifact-card--dark::before {
+  background: var(--graphite);
+}
+
+.artifact-card--favorite {
+  box-shadow: var(--hard-shadow-red);
+}
+
+.artifact-card--permanent::before {
+  background: var(--archive-red);
+}
+
+.artifact-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid currentColor;
+  font-size: var(--text-2xs);
+  letter-spacing: 0.06em;
+}
+
+.artifact-card__code {
+  min-width: 0;
+  border-top: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+}
+
+.artifact-card__code-link {
+  display: block;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.artifact-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  color: var(--graphite);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.055em;
+}
+
+.artifact-card--dark .artifact-card__meta,
+.artifact-card--quote .artifact-card__meta {
+  color: currentColor;
+}
+
+.artifact-card__title,
+.artifact-card__caption {
+  overflow-wrap: anywhere;
+}
+
+.artifact-card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.artifact-card__title a:hover {
+  color: var(--archive-red);
+}
+
+.artifact-card--quote .artifact-card__title a:hover {
+  color: var(--ink);
+}
+
+.artifact-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.artifact-card__answered {
+  position: relative;
+  margin: 0;
+  padding: var(--space-2) 0 var(--space-2) var(--space-4);
+  border-top: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  color: var(--archive-red-dark);
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+}
+
+.artifact-card__answered::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--archive-red);
+  content: "";
+  translate: 0 -50%;
+}
+
+.artifact-card--dark .artifact-card__answered,
+.artifact-card--quote .artifact-card__answered,
+.artifact-grid--wtf .artifact-card__answered {
+  color: var(--paper-bright);
+}
+
+.artifact-card__actions .museum-control {
+  justify-self: start;
+  padding: 0.62rem 0.7rem;
+  border-color: currentColor;
+  color: inherit;
+}
+
+.code-frame {
+  width: 100%;
+  max-height: 30rem;
+  margin: 0;
+  padding: var(--space-4);
+  overflow: auto;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper-deep);
+  text-align: left;
+  text-transform: none;
+  white-space: pre;
+  scrollbar-color: var(--archive-red) var(--ink);
+}
+
+.code-frame code {
+  color: inherit;
+  font: inherit;
+}
+
+.artifact-card--dark .code-frame {
+  border: 1px solid var(--line-light);
+}
+
+.artifact-grid--wtf .artifact-card {
+  border-width: 2px;
+  border-color: var(--ink);
+  background-color: var(--ink-soft);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(238, 234, 224, 0.035) 0,
+    rgba(238, 234, 224, 0.035) 1px,
+    transparent 1px,
+    transparent 8px
+  );
+  color: var(--paper);
+  box-shadow: 0.55rem 0.55rem 0 var(--archive-red-dark);
+}
+
+.artifact-grid--wtf .artifact-card:nth-child(even) {
+  background-color: var(--archive-red);
+}
+
+.artifact-grid--wtf .artifact-card::before {
+  background: var(--archive-red);
+}
+
+.artifact-grid--wtf .artifact-card:nth-child(even)::before,
+.artifact-grid--wtf .artifact-card:nth-child(even)::after {
+  background: var(--ink);
+}
+
+.artifact-grid--wtf .artifact-card__meta,
+.artifact-grid--wtf .tag {
+  color: currentColor;
+}
+
+.artifact-grid--wtf .artifact-card__title a:hover,
+.artifact-grid--wtf .artifact-card__title a:focus-visible {
+  color: var(--paper-bright);
+  text-decoration: underline;
+  text-decoration-thickness: 0.12em;
+}

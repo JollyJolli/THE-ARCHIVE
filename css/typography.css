@@ -1,0 +1,176 @@
+body {
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+h1,
+h2,
+h3,
+.brand-mark,
+.hero-title,
+.section-title,
+.collection-hero,
+.end-file__title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.brand-mark {
+  color: var(--paper-bright);
+  font-size: clamp(0.82rem, 1.2vw, 1.08rem);
+  font-style: normal;
+  letter-spacing: -0.055em;
+  line-height: 0.84;
+  text-decoration: none;
+}
+
+.primary-nav,
+.museum-control,
+.hero-kicker,
+.hero-meta,
+.index-item,
+.section-number,
+.section-note,
+.artifact-card__top,
+.artifact-card__meta,
+.collection-row__number,
+.collection-row__meta,
+.file-tree,
+.architecture-flow,
+.command-index,
+.timeline-entry__date,
+.search-input,
+.button-raw,
+.meta-line,
+.tag,
+.signature {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums slashed-zero;
+  text-transform: uppercase;
+}
+
+.nav-link,
+.museum-control {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.hero-kicker {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+}
+
+.hero-title {
+  margin: 0;
+  font-size: var(--text-hero);
+  letter-spacing: -0.092em;
+  line-height: 0.71;
+  text-wrap: balance;
+}
+
+.hero-title-line {
+  display: block;
+}
+
+.hero-title-line:last-child {
+  color: var(--archive-red);
+}
+
+.hero-meta {
+  font-size: var(--text-xs);
+  letter-spacing: 0.075em;
+  line-height: 1.45;
+}
+
+.origin-copy {
+  font-size: var(--text-lg);
+  line-height: 1.18;
+  text-wrap: pretty;
+}
+
+.section-number {
+  color: var(--archive-red);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+}
+
+.section-title {
+  margin: 0;
+  font-size: var(--text-section);
+  letter-spacing: -0.075em;
+  line-height: 0.78;
+  overflow-wrap: anywhere;
+}
+
+.section-note {
+  color: var(--technical-grey-light);
+  font-size: var(--text-xs);
+  letter-spacing: 0.075em;
+  line-height: 1.5;
+}
+
+.artifact-card__title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 1vw + 0.8rem, 1.65rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.artifact-card__caption {
+  margin: 0;
+  font-size: clamp(0.82rem, 0.35vw + 0.74rem, 1rem);
+  line-height: 1.42;
+}
+
+.artifact-card--quote .artifact-card__caption {
+  font-size: clamp(1.6rem, 3.1vw, 4rem);
+  font-style: italic;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+}
+
+.collection-row__name {
+  font-family: var(--font-sans);
+  font-size: clamp(1.1rem, 2.1vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.collection-hero {
+  font-size: clamp(4rem, 12vw, 12rem);
+  letter-spacing: -0.085em;
+  line-height: 0.72;
+}
+
+.evidence-block,
+.system-row,
+.search-result {
+  font-family: var(--font-editorial);
+}
+
+.code-frame,
+.artifact-viewer__code,
+.file-tree {
+  font-family: var(--font-mono);
+  font-size: clamp(0.7rem, 0.3vw + 0.64rem, 0.9rem);
+  line-height: 1.62;
+}
+
+.end-file__title {
+  font-size: clamp(5rem, 17vw, 18rem);
+  letter-spacing: -0.09em;
+  line-height: 0.68;
+}
+
+.signature {
+  font-size: var(--text-2xs);
+  letter-spacing: 0.09em;
+  line-height: 1.3;
+}
